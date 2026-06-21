@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G14 Sommerprogram 30 min</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <p class="eyebrow">Samnanger G14</p>
+      <h1>Hurtighet & Spenst</h1>
+      <p class="subtitle">30 minutter før avslutningsøvelse og spill</p>
+    </div>
+    <button id="resetBtn" class="ghost-btn">Nullstill</button>
+  </header>
+
+  <main>
+    <section class="hero-card">
+      <div>
+        <span class="badge">Sommerprogram · 6–7 uker</span>
+        <h2>Dagens økt</h2>
+        <p>Velg økt A eller B. Kryss av etter hvert som øvelsene er gjennomført. Hold høy kvalitet, ikke jag mest mulig mengde.</p>
+      </div>
+      <div class="timer-box">
+        <div id="timer">30:00</div>
+        <div class="timer-actions">
+          <button id="startBtn">Start</button>
+          <button id="pauseBtn" class="secondary">Pause</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="tabs">
+      <button class="tab active" data-session="a">Økt A · Akselerasjon</button>
+      <button class="tab" data-session="b">Økt B · Vending</button>
+    </section>
+
+    <section id="sessionContainer" class="session"></section>
+
+    <section class="coach-card">
+      <h2>Viktig</h2>
+      <ul>
+        <li>Dette er hurtighetstrening, ikke kondisjonstrening.</li>
+        <li>Alle sprinter skal ha høy kvalitet og nesten full innsats.</li>
+        <li>Gi nok pause mellom dragene. Det er lov at spillerne står og puster.</li>
+        <li>Stopp før spillerne blir tunge i beina.</li>
+        <li>Etter denne delen: avslutningsøvelse og spill.</li>
+      </ul>
+    </section>
+  </main>
+
+  <nav class="bottom-bar">
+    <button id="scrollTopBtn">Til toppen</button>
+    <button id="nextBtn">Neste øvelse</button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
