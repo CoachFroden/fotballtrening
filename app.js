@@ -39,24 +39,25 @@ const sessions = {
       ]
     },
     {
-      title: "3. Spenst med murkant",
-      time: "7 min",
-      note: "Bruk murkant på ca. 25 cm. Gå ned igjen, ikke hopp ned.",
-      exercises: [
-        {
-          name: "Opphopp på murkant",
-          dose: "3 x 5 hopp",
-          setup: "Stå foran murkanten. Hopp eksplosivt opp med begge bein. Reis deg helt opp. Gå rolig ned igjen.",
-          coach: "Myk landing. Knær over tær. Full kraft i hvert hopp."
-        },
-        {
-          name: "Ettbeins opphopp",
-          dose: "2 x 4 per bein",
-          setup: "Hopp opp på kanten med ett bein. Land kontrollert og hold balansen i ett sekund.",
-          coach: "Dette er krevende. Kutt ned til 1 x 4 hvis kvaliteten blir dårlig."
-        }
-      ]
+      {
+  title: "3. Spenst og eksplosivitet",
+  time: "7 min",
+  note: "Fokus på kraftutvikling og akselerasjon.",
+  exercises: [
+    {
+      name: "Lengdehopp",
+      dose: "3 x 4 hopp",
+      setup: "Hopp så langt som mulig. Marker første hopp og prøv å slå deg selv på forsøk 2 og 3.",
+      coach: "Stor armsving, eksplosivt fraspark og kontrollert landing."
     },
+    {
+      name: "5 bøyler + sprint",
+      dose: "3 runder",
+      setup: "5 eksplosive hopp gjennom bøylene og deretter 10 meter sprint.",
+      coach: "Maks kraft i hvert hopp. Sprint umiddelbart etter siste bøyle."
+    }
+  ]
+},
     {
       title: "4. Hurtighet",
       time: "8 min",
@@ -130,24 +131,25 @@ const sessions = {
       ]
     },
     {
-      title: "3. Spenst og sideveis kraft",
-      time: "7 min",
-      note: "Mer relevant for vendinger og dueller.",
-      exercises: [
-        {
-          name: "Skøytehopp",
-          dose: "3 x 6 hver side",
-          setup: "Hopp sideveis fra ett bein til det andre. Land kontrollert og hold balansen i ett sekund.",
-          coach: "Kvalitet før lengde. Ikke la knærne falle innover."
-        },
-        {
-          name: "Opphopp på murkant",
-          dose: "2 x 5 hopp",
-          setup: "Hopp eksplosivt opp på murkanten med begge bein. Gå rolig ned igjen.",
-          coach: "Hvert hopp skal være eksplosivt, ikke bare raskt gjennomført."
-        }
-      ]
+      {
+  title: "3. Spenst og sideveis kraft",
+  time: "7 min",
+  note: "Fokus på retningsforandring og balanse.",
+  exercises: [
+    {
+      name: "Skøytehopp",
+      dose: "3 x 6 hver side",
+      setup: "Hopp sideveis fra ett bein til det andre.",
+      coach: "Hold balansen ett sekund ved landing."
     },
+    {
+      name: "Ettbeins hopp gjennom bøyler",
+      dose: "2 runder per bein",
+      setup: "Hopp gjennom alle bøylene på samme bein.",
+      coach: "Kontrollert landing og eksplosivt fraspark."
+    }
+  ]
+},
     {
       title: "4. Hurtighet med vending",
       time: "8 min",
