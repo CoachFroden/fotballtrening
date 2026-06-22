@@ -38,7 +38,6 @@ const sessions = {
         }
       ]
     },
-    {
       {
   title: "3. Spenst og eksplosivitet",
   time: "7 min",
@@ -130,7 +129,6 @@ const sessions = {
         }
       ]
     },
-    {
       {
   title: "3. Spenst og sideveis kraft",
   time: "7 min",
