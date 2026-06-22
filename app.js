@@ -38,7 +38,7 @@ const sessions = {
         }
       ]
     },
-      {
+  {
   title: "3. Spenst og eksplosivitet",
   time: "7 min",
   note: "Fokus på kraftutvikling og akselerasjon.",
@@ -47,13 +47,13 @@ const sessions = {
       name: "Lengdehopp",
       dose: "3 x 4 hopp",
       setup: "Hopp så langt som mulig. Marker første hopp og prøv å slå deg selv på forsøk 2 og 3.",
-      coach: "Stor armsving, eksplosivt fraspark og kontrollert landing."
+      coach: "Stor armsving, eksplosivt fraspark og kontrollert landing. Konkurrer mot ditt eget beste resultat."
     },
     {
-      name: "5 bøyler + sprint",
+      name: "5 hekker + sprint",
       dose: "3 runder",
-      setup: "5 eksplosive hopp gjennom bøylene og deretter 10 meter sprint.",
-      coach: "Maks kraft i hvert hopp. Sprint umiddelbart etter siste bøyle."
+      setup: "Hopp eksplosivt over 5 små hekker (ca. 30 cm) med samlede bein. Sprint 10 meter umiddelbart etter siste hekk.",
+      coach: "Maks kraft i hvert hopp. Tenk høyde og eksplosivitet, ikke bare fart gjennom hekkene. Sprint direkte etter siste hekk."
     }
   ]
 },
@@ -141,11 +141,11 @@ const sessions = {
       coach: "Hold balansen ett sekund ved landing."
     },
     {
-      name: "Ettbeins hopp gjennom bøyler",
-      dose: "2 runder per bein",
-      setup: "Hopp gjennom alle bøylene på samme bein.",
-      coach: "Kontrollert landing og eksplosivt fraspark."
-    }
+  name: "Ettbeins hopp over hekker",
+  dose: "2 runder per bein",
+  setup: "Hopp over 5 små hekker på samme bein. Gjennomfør først med høyre bein, deretter venstre.",
+  coach: "Kontrollert landing og eksplosivt fraspark. Kvalitet er viktigere enn fart."
+}
   ]
 },
     {
